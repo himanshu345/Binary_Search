@@ -1,0 +1,36 @@
+\contentsline {section}{\numberline {1}Overview}{2}{section.1}%
+\contentsline {section}{\numberline {2}One-Time Setup}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Step 1 --- Install WSL2 Ubuntu}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Step 2 --- Install system packages inside WSL}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Step 3 --- Initialise opam and create the CertiCoq switch}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Step 4 --- Install CertiCoq (long build)}{3}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Layer 1 --- Formal Verification (\texttt {BinarySearch.v})}{3}{section.3}%
+\contentsline {subsection}{\numberline {3.1}What is in the file}{3}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Syntax walkthrough}{3}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Safe array access}{4}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Sortedness predicate}{4}{subsubsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.3}The recursive implementation}{4}{subsubsection.3.2.3}%
+\contentsline {subsubsection}{\numberline {3.2.4}Top-level entry point}{5}{subsubsection.3.2.4}%
+\contentsline {subsubsection}{\numberline {3.2.5}Correctness theorem}{5}{subsubsection.3.2.5}%
+\contentsline {subsubsection}{\numberline {3.2.6}Sanity checks}{5}{subsubsection.3.2.6}%
+\contentsline {subsection}{\numberline {3.3}Commands to compile and verify}{6}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Layer 2 --- CertiCoq Compilation}{6}{section.4}%
+\contentsline {subsection}{\numberline {4.1}What is CertiCoq?}{6}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}File: \texttt {coq/CertiCoqCompile.v}}{6}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}File: \texttt {coq/CertiCoqDriver.v}}{7}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}CertiCoq command reference}{8}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Commands to run the CertiCoq compilation}{8}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Understanding the Generated C}{9}{section.5}%
+\contentsline {subsection}{\numberline {5.1}The value representation}{9}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}GC protocol --- seen in every generated function}{9}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Pattern matching compiles to \texttt {switch}}{10}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Key function names in the generated file}{10}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}The glue code (\texttt {glue\_binary\_search.c})}{10}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}The hand-written driver: \texttt {main.c}}{11}{subsection.5.6}%
+\contentsline {section}{\numberline {6}Layer 3 --- Building and Running}{11}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Directory layout}{11}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Build commands (inside WSL)}{12}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Expected output}{13}{subsection.6.3}%
+\contentsline {section}{\numberline {7}Comparison: Generated C vs.\ Hand-Written C}{13}{section.7}%
+\contentsline {section}{\numberline {8}All Commands in Order (Quick Reference)}{13}{section.8}%
+\contentsline {section}{\numberline {9}Troubleshooting}{15}{section.9}%
